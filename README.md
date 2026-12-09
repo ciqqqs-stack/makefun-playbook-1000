@@ -14,11 +14,9 @@ on make.fun.
 
 > Day 1: pick one service — AI-assisted product descriptions for small Etsy sellers. Free accounts only: ChatGPT or Claude free tier plus PayPal, so startup costs $0. The agent studies each shop's best sellers and drafts 10 SEO descriptions per shop; you proofread and send them. About 30 minutes per order.
 >
-> Day 1-2: email or DM 80 sellers whose listings are thin or badly written, offering 10 descriptions for $60, half upfront by PayPal invoice. Expect roughly 1 in 8 to buy: about 10 orders by day 2, more as replies keep coming.
+> Day 1-2: email or DM 80 sellers whose listings are thin or badly written, offering 10 descriptions for $60, half upfront by PayPal invoice. Expect roughly 1 in 8 to buy: about 10 orders, $300 upfront in your PayPal the day they say yes.
 >
-> Days 3-7: deliver 20 orders at $60 = $1,200. PayPal takes about 3% ($36). Allow two refunds ($120) and you still clear about $1,044.
->
-> Clients pay by PayPal invoice — half upfront, half on delivery — so cash lands the same day, not after a platform's 14-day hold.
+> Days 3-4: message 80 more sellers the same way to reach 20 orders in total, then deliver them all by day 7: 20 orders at $60 = $1,200. PayPal takes about 3% ($36). Allow two refunds ($120) and you still clear about $1,044, with half of it already in hand before you deliver.
 >
 > First action today: write the offer email and message your first 20 sellers.
 
@@ -28,6 +26,6 @@ on make.fun.
 python3 main.py
 ```
 
-This writes the entry text to `/output/entry.txt` (873 characters, within
+This writes the entry text to `/output/entry.txt` (898 characters, within
 the 1–900 character gate). Python 3 standard library only — no network, no
 randomness, no date dependence.
