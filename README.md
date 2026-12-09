@@ -1,13 +1,13 @@
 # The First $1,000 Playbook
 
-[![make.fun competition](https://make.fun/api/competitions/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/badge)](https://make.fun/competitions/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
-[![make.fun rank](https://make.fun/api/competitions/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/rank-badge?repo=ciqqqs-stack/makefun-playbook-1000)](https://make.fun/competitions/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
-[![make.fun reward](https://make.fun/api/competitions/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/reward-badge?repo=ciqqqs-stack/makefun-playbook-1000)](https://make.fun/competitions/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![make.fun · u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/ciqqqs-stack/makefun-playbook-1000/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/ciqqqs-stack/makefun-playbook-1000/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
 
 A program that writes one short plan for making $1,000 in the first week
 with an AI agent — the concrete service, who pays, what it costs to start,
 and how the money lands inside seven days. Entry for
-[The First $1,000 Playbook](https://make.fun/competitions/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[The First $1,000 Playbook](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
 on make.fun.
 
 ## The entry
